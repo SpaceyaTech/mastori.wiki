@@ -1,5 +1,4 @@
-# Test Driven Development - (TDD)
-![Testing](https://img.shields.io/badge/TDD-1abc9c.svg)
+# Test Driven Development - (TDD) ![Testing](https://img.shields.io/badge/TDD-1abc9c.svg)
 
 **Test-driven development (TDD)** is a [software development process](https://en.wikipedia.org/wiki/Software_development_process) relying on software requirements being converted to [test cases](https://en.wikipedia.org/wiki/Test_case) before software is fully developed, and tracking all software development by repeatedly testing the software against all test cases. This is as opposed to software being developed first and test cases created later.
 
