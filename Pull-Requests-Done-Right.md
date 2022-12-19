@@ -5,6 +5,8 @@ In their simplest form, pull requests are a mechanism for a developer to notify 
 
 
 ## Merge Conflicts
-That said, not all pull request get merged since there are alot óf factors that come to play. The very first thing that github points out when creating a PR is the merge status. Whether the commit history is linear and things like that and in the event where the pull request notices a conflict that needs to be addressed it prescribes various remedies. 
+Merge conflicts happen when you merge branches that have competing commits, and Git needs your help to decide which changes to incorporate in the final merge.
+
+That said, not all pull request get merged since there are alot of factors that come to play. The very first thing that github points out when creating a PR is the merge status. Whether the commit history is linear and things like that and in the event where the pull request notices a conflict that needs to be addressed it prescribes various remedies. 
 
 ## Avoiding Merge Conflicts
