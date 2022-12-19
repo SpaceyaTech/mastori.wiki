@@ -1,11 +1,15 @@
-# Pull requests done right
+# Pull requests Done Right
+![IMG_20221219_172358](https://user-images.githubusercontent.com/23496280/208447388-d6fb204e-c85a-4fd6-bfae-e6ef15fb67c9.jpg)
+
 ## Pull requests 
 In their simplest form, pull requests are a mechanism for a developer to notify team members that they have completed a feature. Once their feature branch is ready, the developer files a pull request. This lets everybody involved know that they need to review the code and merge it into the main branch.
 [Read more](https://www.atlassian.com/git/tutorials/making-a-pull-request)
+![images_1671459797652](https://user-images.githubusercontent.com/23496280/208448369-bdabf22c-800a-4f45-940c-ca3fd8f15875.png)
 
 
 ## Merge Conflicts
 Merge conflicts happen when you merge branches that have competing commits, and Git needs your help to decide which changes to incorporate in the final merge.
+
 
 That said, not all pull request get merged since there are alot of factors that come to play. The very first thing that github points out when creating a PR is the merge status. Whether the commit history is linear and things like that and in the event where the pull request notices a conflict that needs to be addressed it prescribes various remedies. 
 
@@ -14,6 +18,7 @@ Further reading
 * [About pull request merges](https://docs.github.com/en/articles/about-pull-request-merges)
 * [Resolving a merge conflict using the command line](https://docs.github.com/en/github/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line)
 * [Resolving a merge conflict on GitHub](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-on-github)
+![IMG_20221219_173143](https://user-images.githubusercontent.com/23496280/208449290-be7d3de6-018d-4dbe-bf52-69b5e2900bb5.jpg)
 
 
 ## Avoiding Merge Conflicts
