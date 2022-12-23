@@ -77,11 +77,12 @@ If applied, this commit will _your subject line here_
 If you set this to the path of a file on your system, Git will use that file as the default initial message when you commit. The value in creating a custom commit template is that you can use it to remind yourself (or others) of the proper format and style when creating a commit message.
 
 For instance, consider a template file at ~/.gitmessage.txt that looks like this:
-Copy the template and save it on your local machine.
+
+> _Copy the template and save it on your local machine._
 
 > Template:
 
-```
+```html
 # Title: Summary, imperative, start upper case, don't end with a period
 # No more than 50 chars. #### 50 chars is here:  #
 
