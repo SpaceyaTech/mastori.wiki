@@ -26,7 +26,7 @@ Keep in mind: [This](http://tbaggery.com/2008/04/19/a-note-about-git-commit-mess
 
 For example:
 
-```
+```html
 # Title: Summary, imperative, start upper case, don't end with a period
 # No more than 50 chars. #### 50 chars is here:  #
 
@@ -77,6 +77,9 @@ If applied, this commit will _your subject line here_
 If you set this to the path of a file on your system, Git will use that file as the default initial message when you commit. The value in creating a custom commit template is that you can use it to remind yourself (or others) of the proper format and style when creating a commit message.
 
 For instance, consider a template file at ~/.gitmessage.txt that looks like this:
+Copy the template and save it on your local machine.
+
+> Template:
 
 ```
 # Title: Summary, imperative, start upper case, don't end with a period
@@ -101,15 +104,6 @@ For instance, consider a template file at ~/.gitmessage.txt that looks like this
 # 5. Use the imperative mood in the subject line
 # 6. Wrap the body at 72 characters
 # 7. Use the body to explain what and why vs. how
-
-# Please enter the commit message for your changes. Lines starting
-# with '#' will be ignored, and an empty message aborts the commit.
-#
-# On branch master
-# Your branch is up to date with 'origin/main'.
-#
-# Changes to be committed:
-#       new file:   installation.md
 #
 ```
 
