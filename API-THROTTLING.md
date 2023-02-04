@@ -1,6 +1,7 @@
 # API THROTTLING
 
-## What is API throttling ?Also called Rate limiting.
+## What is API throttling ?
+Also called Rate limiting.
 
 It is controlling the rate of requests that clients can make to an API. This can be done for various reasons but mainly to prevent abuse of an API.
 How it works
