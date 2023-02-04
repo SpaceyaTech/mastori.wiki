@@ -16,7 +16,7 @@ In this implementation I assume you know how to setup a django project. I have s
 
 Throttling classes are inbuilt into the Django Rest Framework hence no library needs to be installed.
 
-In the settings.py file add this.
+In the **_settings.py_** file add this.
 
 ```python
 REST_FRAMEWORK = {
@@ -34,7 +34,7 @@ From this example Unauthenticated users will only be able to make 20 requests pe
 
 ### Add Throttling to a view
 
-You pass a throttle class to the throttle_clasess attribute for class based views.
+You pass a throttle class to the **_throttle_clasess_** attribute for class based views.
 
 ```python
 from  rest_framework.generics import ListAPIView
@@ -45,7 +45,7 @@ class Blogview(ListAPIView):
     serializer_class = BlogSerializer
     throttle_classes = [UserRateThrottle]
 ```
-In function based views use the throttle_classes decorator.
+In function based views use the **_throttle_classes_** decorator.
 
 ```python
 @api_view(['GET'])
@@ -60,14 +60,14 @@ Now for either of these views the authenticated users will be limited to only 40
 
 ### Custom throttling classes
 
-You can use a throttles.py file in the app folder to write a custom throttling class for specific views as shown.
+You can use a **_throttles.py_** file in the app folder to write a custom throttling class for specific views as shown.
 ```python
 from rest_framework.throttling import UserRateThrottle
 
 class BlogRateThrottle(UserRateThrottle):
     scope = 'blog'
 
-You also need to update the settings.py file to this.
+You also need to update the _**settings.py**_ file to this.
 
 
 REST_FRAMEWORK = {
@@ -85,6 +85,7 @@ REST_FRAMEWORK = {
 ```
 
 You can then add this custom throttle class to your view.
+
 ```python
 from  rest_framework.generics import ListAPIView
 from blog.serializers import BlogSerializer
@@ -119,4 +120,4 @@ class BlogViewSet(viewsets. ModelViewSet):
 ```
 ## Conclusion
 
-API throttling is a cool and powerful feature , however you shouldn’t treat it as security feature against brute forcing or denial-of-service attacks due to reasons like spoofing of IP origins.
+API throttling is a cool and powerful feature , however you shouldn’t treat it as a security feature against brute forcing or denial-of-service attacks due to reasons like spoofing of IP origins.
