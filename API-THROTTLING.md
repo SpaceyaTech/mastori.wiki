@@ -4,13 +4,15 @@
 Also called Rate limiting.
 
 It is controlling the rate of requests that clients can make to an API. This can be done for various reasons but mainly to prevent abuse of an API.
-How it works
+### How it works
 
 The IP address of an incoming request is used to generate a unique key to throttle against. For authenticated users, the user id is used to generate a unique key to throttle against.
-How to implement it
+
+### How to implement it
 
 In this implementation I assume you know how to setup a django project. I have setup a project with a blog app.
-Set the throttling policy
+
+### Set the throttling policy
 
 Throttling classes are inbuilt into the Django Rest Framework hence no library needs to be installed.
 
@@ -29,7 +31,8 @@ REST_FRAMEWORK = {
 ```
 
 From this example Unauthenticated users will only be able to make 20 requests per minute while authenticated users can make 40 requests per minute.
-Add Throttling to a view
+
+### Add Throttling to a view
 
 You pass a throttle class to the throttle_clasess attribute for class based views.
 
@@ -54,7 +57,8 @@ def blog_view(request, format=None):
     return Response(content)
 ```
 Now for either of these views the authenticated users will be limited to only 40 requests per minute.
-Custom throttling classes
+
+### Custom throttling classes
 
 You can use a throttles.py file in the app folder to write a custom throttling class for specific views as shown.
 ```python
@@ -91,7 +95,8 @@ class BlogView(ListAPIView):
     throttle_classes = [BlogRateThrottle]
 ```
 For this view only , authenticated users will now be limited to 10 requests per minute.
-Throttling specific HTTP methods
+
+### Throttling specific HTTP methods
 
 In the example below only the post request in the viewset is throttled.
 ```python
